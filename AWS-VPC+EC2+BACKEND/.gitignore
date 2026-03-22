@@ -1,0 +1,175 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfstate.lock.hcl
+.terraform/
+.terraform.lock.hcl
+.terraform.*.lock.hcl
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.history/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+*.tfvars
+*.tfvars.json
+!example.tfvars
+
+# OS files
+Thumbs.db
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+crash.log
+crash.*.log
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Diagnostic files
+.terraformrc
+terraform.rc
+debug.tfplan
+
+# Direnv
+.direnv
+
+# pyenv
+.python-version
+
+# Local development
+local/
+*/local/
+dist/
+build/
+
+# Kubernetes
+kubeconfig
+kubeconfig.*
+
+# Cloud provider credentials (never commit these!)
+.aws/credentials
+.aws/config
+.gcloud/
+serviceAccountKey.json
+gcr-key.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Ruby
+.ruby-version
+Gemfile.lock
+
+# Misc
+.secrets
+secrets.yml
+secrets.yaml
+*.pem
+*.key
+*.pub
+.config/
+config.local.yaml
+
+# Build outputs
+*.jar
+*.exe
+*.out
+*.app
+
+# Backup files
+*.backup
+*.bak
+
+# Lock files (for non-Terraform projects)
+Gemfile.lock
+package-lock.json
+yarn.lock
+poetry.lock
+
+# CI/CD
+.github/workflows/secrets.yaml
+
+# Documentation generated files
+docs/generated
+docs/build
+
+# Test coverage
+coverage/
+.coverage
+.nyc_output/
+
+# Generated files
+generated/
+dist/
+output/
+
+# Windows-specific
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+$RECYCLE.BIN/
+
+# macOS-specific
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.DS_Store
+
+# Linux-specific
+*~
+.nfs*
+
+# Any local override files
+local.tfvars
+local.auto.tfvars
+development.tfvars
+development.auto.tfvars
+
+# SSH Keys (IMPORTANT: Never commit private keys!)
+**/*.pem
+**/*.key
+!example.pem
+
+# Certificates
+**/*.crt
+**/*.csr
+**/*.cer
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar

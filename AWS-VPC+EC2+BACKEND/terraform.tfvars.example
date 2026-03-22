@@ -1,0 +1,19 @@
+# Example Terraform Variables File
+# Copy this file to terraform.tfvars and edit the values as needed
+
+aws_region          = "ca-central-1"
+environment          = "dev"
+project_name         = "MTN-CMR-DLA"
+vpc_cidr             = "10.0.0.0/24"
+public_subnet_cidr   = "10.0.0.0/25"
+private_subnet_cidr  = "10.0.0.128/25"
+public_subnet_az     = "ca-central-1a"
+private_subnet_az    = "ca-central-1b"
+key_pair_name        = "march22"
+ami_id               = "ami-0559468e9990e58d5"
+instance_type        = "t2.micro"
+public_instance_count = 10
+private_instance_count = 5
+bastion_instance_type = "t2.micro"
+enable_bastion       = true
+ssh_port             = 22

@@ -1,0 +1,102 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.vim/
+*.iml
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Crash logs and diagnostics
+crash.log
+crash.*.log
+
+# System files
+.DStore
+.AppleDouble
+.LSOverride
+*.pem
+*.key
+*.pub
+
+# Password and SSH files
+*.key
+*.pem
+id_rsa
+id_rsa.pub
+
+# Ignore plan files
+*.tfplan
+
+# macOS
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+ehthumbs.db
+desktop.ini
+
+# Linux
+.directory
+
+# Logs
+*.log
+logs/
+
+# Node modules (if using Terraform modules from npm)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+
+# Any local variable files
+local.tfvars
